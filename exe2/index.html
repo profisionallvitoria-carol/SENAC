@@ -9,9 +9,18 @@
     <div>
         <input type = number id="base">
         <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base digitada</button>
+        <button onclick = "areaRetangulo">Mostrar a área</button>
     </div>
-    <script src="exe2.js"> </script>
+    
+    <script> 
+        function areaRetangulo(){
+            let base = document.getElementById("base").value;
+            let altura = document.getElementById("altura").value;
+            let area = base * altura;
+            document.write("O resultado final da área é:" + area);
+
+        }
+    </script>
  
 </body>
 </html>
