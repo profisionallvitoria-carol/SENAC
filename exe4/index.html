@@ -3,15 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 4</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base</button>
+        <input type = "number" id="preco" placeholder="Preço do produto">
+        <input type = "number" id="desconto" placeholder="Desconto 10(%)">
+        <button onclick = "descontoProduto()">Mostrar Desconto</button>
     </div>
-    <script src="exe4.js"> </script>
+    <script> 
+        function descontoProduto() {
+            let preco = Number(document.getElementById("preco").value);
+            let desconto = Number(document.getElementById("desconto").value);
+            if (preco < 100){
+                document.write("O produto não possui desconto.");
+                return;
+            }else {
+            let precoFinal = preco - (preco * (desconto / 100));
+            document.write("O preço final do produto com desconto é: R$ " + precoFinal);
+            }
+        }
+    </script>
  
 </body>
 </html>

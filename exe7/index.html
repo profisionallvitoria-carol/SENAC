@@ -3,15 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 7</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base</button>
+        <input type = "number" id="temperatura" placeholder="Digite a temperatura: ">
+        
+        <button onclick = "classificacaoTemperatura()">Mostrar a temperatura</button>
     </div>
-    <script src="exe7.js"> </script>
+    <script>
+        function classificacaoTemperatura() {
+            let temperatura = Number(document.getElementById("temperatura").value);
+            if (temperatura > 30) {
+                document.write("A temperatura esta quente.");
+            } else if (temperatura >= 20 && temperatura <= 30) {
+                document.write("A temperatura esta agradável.");
+            } else {
+                document.write("A temperatura esta fria.");
+            }
+        }
+    </script>
  
 </body>
 </html>

@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 2</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "areaRetangulo">Mostrar a área</button>
+        <input type="number" id="base">
+        <input type="number" id="altura">
+        <button onclick="areaRetangulo()">Mostrar a área</button>
     </div>
     
     <script> 
         function areaRetangulo(){
-            let base = document.getElementById("base").value;
-            let altura = document.getElementById("altura").value;
+            let base = Number(document.getElementById("base").value);
+            let altura = Number(document.getElementById("altura").value);
             let area = base * altura;
             document.write("O resultado final da área é:" + area);
 

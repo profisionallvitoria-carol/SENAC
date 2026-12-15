@@ -3,15 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 3</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base</button>
+        <input type="text" id="nome" placeholder="Nome">
+        <input type="number" id="idade" placeholder="Idade">
+        <button onclick="verificarIdade()">Verificar Idade</button>
     </div>
-    <script src="exe3.js"> </script>
+    <script>
+        function verificarIdade() {
+            let nome = document.getElementById("nome").value;
+            let idade = Number(document.getElementById("idade").value);
+
+            if (idade >= 18) {
+                document.write(nome + " é maior de idade.");
+            } else {
+                document.write(nome + " não é maior de idade.");
+            }
+        }
+    </script>
  
 </body>
 </html>

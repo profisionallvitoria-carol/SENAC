@@ -3,15 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 9</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base</button>
+        <input type = "number" id="salario" placeholder="Digite o salário do funcionário: ">
+        <button onclick = "calculandoBonus()">Calcular salário</button>
     </div>
-    <script src="exe9.js"> </script>
+    <script>
+    function calculandoBonus() {
+        let salario = Number(document.getElementById("salario").value);
+        let bonus = 0;
+        if (salario < 2000) {
+            bonus = salario * 0.2;
+        } else {
+            bonus = salario * 0.1;
+        }
+        let salarioFinal = salario + bonus;
+        document.write("O salário final do funcionário é: " + salarioFinal);
+    }
+    
+    </script>
  
 </body>
 </html>

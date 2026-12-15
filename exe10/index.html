@@ -3,15 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 10</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base</button>
+        <input type = "number" id="numero1" placeholder="Digite o primeiro número: ">
+        <input type = "number" id="numero2" placeholder="Digite o segundo número: ">
+        <input type = "number" id="numero3" placeholder="Digite o terceiro número: ">
+        <button onclick = "maiorNumero()">Mostrar o maior número</button>
     </div>
-    <script src="exe10.js"> </script>
+    <script>
+        function maiorNumero() {
+            let numero1 = Number(document.getElementById("numero1").value);
+            let numero2 = Number(document.getElementById("numero2").value);
+            let numero3 = Number(document.getElementById("numero3").value);
+
+            let maior;
+
+            if (numero1 > numero2 && numero1 > numero3) {
+                maior = numero1;
+            } else if (numero2 > numero1 && numero2 > numero3) {
+                maior = numero2;
+            } else {
+                maior = numero3;
+            }
+
+            document.write("O maior número é: " + maior);
+    }
+    </script>
  
 </body>
 </html>

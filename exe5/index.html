@@ -3,15 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script - Atividade Inicial</title>
+    <title>Exercício 5</title>
 </head>
 <body>
     <div>
-        <input type = number id="base">
-        <input type = number id="altura">
-        <button onclick = "mostrarBase">Mostrar a base</button>
+        <input type = "number" id="numero" placeholder = "Digite um número: ">
+        <button onclick = "numeroParImpar()">Verificar Par/Ímpar</button>
     </div>
-    <script src="exe5.js"> </script>
+
+    <script>
+    function numeroParImpar() {
+        let numero = Number(document.getElementById("numero").value);
+        if (numero % 2 === 0) {
+            document.write("O número " + numero + " é par.");
+        }else{
+            document.write("O número " + numero + " é ímpar.");
+
+
+        }
+    }
+    </script>
  
 </body>
 </html>
